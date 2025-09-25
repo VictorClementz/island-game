@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66719c81c20f9904998a912a182e8094, type: 3}
+  m_Name: ResourceBuilding
+  m_EditorClassIdentifier: 
+  buildingName: WoodCollector
+  buildingPrefab: {fileID: 8407916562501886577, guid: 83e2c4f2a1f82be4cb5b8173de2fc90e, type: 3}
+  icon: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
+  cost: []
+  requiredMainBuildingLevel: 1
+  description: 
+  collectedResource: {fileID: 11400000, guid: d539a284e2d25684a86506c676cf995d, type: 2}
+  workerPrefab: {fileID: 524672318519614757, guid: 93a2a469e35a0f9418f36e7c38ab0377, type: 3}
+  resourcePrefab: {fileID: 6060161651040482398, guid: f82cdd96997c8514d818fdef4a22b106, type: 3}
+  maxWorkers: 1
+  collectionRadius: 10

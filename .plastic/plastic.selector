@@ -1,0 +1,4 @@
+repository "Spel/Spel@5772479694774@cloud"
+  path "/"
+    br "/main"
+    co "/main"
